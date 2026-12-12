@@ -1,5 +1,6 @@
 # Lei nº 8.443, de 1992 — Áudio completo
 
+Áudio produzido em 12 de dezembro de 2026.
 Lei nº 8.443, de 16 de julho de 1992 (dispõe sobre a Lei Orgânica do Tribunal de Contas da União e dá outras providências) — texto compilado, em áudio, em português, lida do início ao fim.
 
 **Ouça online:** https://sosmaringa.github.io/Lei-8443-1992-Lei-Organica-TCU/
